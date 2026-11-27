@@ -1,0 +1,12 @@
+[
+    {
+        "id": 101,
+        "email": "customer@gmail.com",
+        "status": "open"
+    },
+    {
+        "id": 102,
+        "email": "admin@gmail.com",
+        "status": "closed"
+    }
+]
