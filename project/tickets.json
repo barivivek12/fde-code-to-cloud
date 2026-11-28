@@ -1,12 +1,27 @@
 [
     {
         "id": 101,
-        "email": "customer@gmail.com",
-        "status": "open"
+        "email": " CUSTOMER@GMAIL.COM ",
+        "status": " OPEN "
     },
     {
         "id": 102,
         "email": "admin@gmail.com",
         "status": "closed"
+    },
+    {
+        "id": 103,
+        "email": "invalid-email",
+        "status": "open"
+    },
+    {
+        "id": 104,
+        "email": "user@yahoo.com",
+        "status": "pending"
+    },
+    {
+        "id": 105,
+        "email": "test@gmail.com",
+        "status": "unknown"
     }
 ]

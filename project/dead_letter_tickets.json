@@ -1,0 +1,18 @@
+[
+    {
+        "id": 103,
+        "email": "invalid-email",
+        "status": "open",
+        "errors": [
+            "Invalid email"
+        ]
+    },
+    {
+        "id": 105,
+        "email": "test@gmail.com",
+        "status": "unknown",
+        "errors": [
+            "Invalid status"
+        ]
+    }
+]
